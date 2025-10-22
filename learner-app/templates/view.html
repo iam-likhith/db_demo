@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>View Learners</title>
+</head>
+<body>
+    <h1>Learners List</h1>
+    <a href="/">Add New Learner</a>
+    <table border="1" cellpadding="10" cellspacing="0">
+        <tr>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Phone</th>
+            <th>Profile Image</th>
+        </tr>
+        {% for learner in learners %}
+        <tr>
+            <td>{{ learner[0] }}</td>
+            <td>{{ learner[1] }}</td>
+            <td>{{ learner[2] }}</td>
+            <td>
+                {% if learner[3] %}
+                <img src="{{ learner[3] }}" width="100">
+                {% else %}
+                N/A
+                {% endif %}
+            </td>
+        </tr>
+        {% endfor %}
+    </table>
+</body>
+</html>
+

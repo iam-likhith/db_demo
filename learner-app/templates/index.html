@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Learner</title>
+</head>
+<body>
+    <h1>Add Learner</h1>
+    <form action="/add" method="POST" enctype="multipart/form-data">
+        <label>Name:</label><br>
+        <input type="text" name="name" required><br><br>
+
+        <label>Email:</label><br>
+        <input type="email" name="email" required><br><br>
+
+        <label>Phone:</label><br>
+        <input type="text" name="phone" required><br><br>
+
+        <label>Profile Image:</label><br>
+        <input type="file" name="image"><br><br>
+
+        <button type="submit">Submit</button>
+    </form>
+    <br>
+    <a href="/learners/">View Learners</a>
+</body>
+</html>
+
